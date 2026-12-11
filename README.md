@@ -223,6 +223,10 @@ docker run --rm -p 10000:10000 --env-file .env -e PORT=10000 musiccore-backend
 ```
 
 The container uses PHP 8.3 CLI, builds the frontend assets, installs production Composer dependencies, and serves Laravel on port `10000` by default.
+The startup command does not clear the application cache on each restart.
+When using the database cache store, manually running `php artisan cache:clear`
+requires the database cache table and a database user with delete permissions;
+alternatively, configure a writable file cache store.
 
 ## Project Structure
 

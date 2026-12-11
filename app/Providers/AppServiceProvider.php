@@ -24,7 +24,7 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         URL::forceScheme('http');
-        // URL::forceScheme('https');
+        URL::forceScheme('https');
 
         $limit = function (string $key, int $default, string $category) {
             $envKeys = [

@@ -85,6 +85,11 @@ APP_URL=http://localhost
 DB_CONNECTION=sqlite
 ```
 
+For production, set `APP_URL` in the deployment environment to the public HTTPS
+origin (for example, `https://musiccore-api.onrender.com`). The app trusts the
+forwarded protocol from its Render proxy so generated asset and Livewire URLs
+remain HTTPS.
+
 For PostgreSQL:
 
 ```dotenv
